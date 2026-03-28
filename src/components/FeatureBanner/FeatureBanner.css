@@ -1,0 +1,96 @@
+.feature-banner {
+  padding: 30px 0;
+  background: var(--primary-lighter);
+}
+
+.feature-banner__track {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: 8px;
+}
+
+.feature-banner__card {
+  min-width: 280px;
+  flex: 1;
+  padding: 24px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s;
+  scroll-snap-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.feature-banner__card.active {
+  transform: scale(1.02);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.feature--investment {
+  background: linear-gradient(135deg, #1a4d5c, #1e7a84);
+  color: #fff;
+}
+
+.feature--home {
+  background: linear-gradient(135deg, #b8860b, #d4a017);
+  color: #fff;
+}
+
+.feature--askab {
+  background: linear-gradient(135deg, #2a6f6f, #3aafa9);
+  color: #fff;
+}
+
+.feature--sip {
+  background: linear-gradient(135deg, #1a4d5c, #3aafa9);
+  color: #fff;
+}
+
+.feature-banner__title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.feature-banner__desc {
+  font-size: 14px;
+  line-height: 1.5;
+  opacity: 0.9;
+}
+
+.feature-banner__hl {
+  font-size: 22px;
+  font-weight: 700;
+  display: block;
+  margin: 4px 0;
+}
+
+.feature-banner__dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.feature-banner__dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #b0d8d5;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.feature-banner__dot.active {
+  background: var(--primary);
+}
+
+@media (max-width: 768px) {
+  .feature-banner__card {
+    min-width: 260px;
+  }
+}
